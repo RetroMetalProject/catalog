@@ -1,5 +1,5 @@
 retrometal-catalog 1
-serial 2
+serial 3
 date 2026-12-20
 api 1
 
@@ -10,7 +10,21 @@ text The menu that starts, installs and updates the apps.
 licence GPL-3.0-or-later
 source https://github.com/RetroMetalProject/launcher
 
-release stable e4c103b6
-zip pi3 995633 6e42f42a7bd85466ff9acadaf67a44d7ec7fce8d9f1e088eac025fb813251831 https://github.com/RetroMetalProject/launcher/releases/download/build-e4c103b6/launcher-e4c103b6-pi3.zip
-zip pi4 1050739 9324786d4cb8eb917a29ec79f715d765375db4bbe2380fc91f800e54e9e6a68f https://github.com/RetroMetalProject/launcher/releases/download/build-e4c103b6/launcher-e4c103b6-pi4.zip
-zip pi5 1111456 b955d97f8408d719a59cb3d74ef148d894c998166fd3b9c88dadc83085c18f0b https://github.com/RetroMetalProject/launcher/releases/download/build-e4c103b6/launcher-e4c103b6-pi5.zip
+release stable 0.9.0-beta
+zip pi3 1007913 2d09e45d123d7dd822317921ea8f7be146344e5bf7b9ab3d92ea2360625ff370 https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0-beta/launcher-0.9.0-beta-pi3.zip
+zip pi4 1071448 12832d302aa2325e30bd1eed1c6d6f026c67925abfe141a910adfd9e732736a7 https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0-beta/launcher-0.9.0-beta-pi4.zip
+zip pi5 1131089 92bee64d0b33eccb4e459ea1fa3e8b0d8f5ee8eea6351d189091f6e7ef590028 https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0-beta/launcher-0.9.0-beta-pi5.zip
+
+[metalnext]
+name MetalNext
+kind system
+text ZX Spectrum Next.
+licence GPL-3.0-only
+source https://github.com/RetroMetalProject/metalnext
+keep cmdline.txt
+keep video.txt
+
+release stable 0.5.8-beta
+zip pi3 1530180 1954ee20d579a263a2ae3900f175f66fe5f275c4ecf4343e0640f3250b769c85 https://github.com/RetroMetalProject/metalnext/releases/download/v0.5.8-beta/metalnext-0.5.8-beta-pi3.zip
+zip pi4 1594464 e3de8f6e442178b8f27287f45882eb6fd9d9fa8fb11bb0edcf3c181501974509 https://github.com/RetroMetalProject/metalnext/releases/download/v0.5.8-beta/metalnext-0.5.8-beta-pi4.zip
+zip pi5 1655792 7c903329c8a9ff0555f306b3cb49ae8df233982d098deedc2b6fa61ccbe18a8e https://github.com/RetroMetalProject/metalnext/releases/download/v0.5.8-beta/metalnext-0.5.8-beta-pi5.zip
