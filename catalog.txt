@@ -1,5 +1,5 @@
 retrometal-catalog 1
-serial 3
+serial 4
 date 2026-12-20
 api 1
 
@@ -10,10 +10,10 @@ text The menu that starts, installs and updates the apps.
 licence GPL-3.0-or-later
 source https://github.com/RetroMetalProject/launcher
 
-release stable 0.9.0-beta
-zip pi3 1007913 2d09e45d123d7dd822317921ea8f7be146344e5bf7b9ab3d92ea2360625ff370 https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0-beta/launcher-0.9.0-beta-pi3.zip
-zip pi4 1071448 12832d302aa2325e30bd1eed1c6d6f026c67925abfe141a910adfd9e732736a7 https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0-beta/launcher-0.9.0-beta-pi4.zip
-zip pi5 1131089 92bee64d0b33eccb4e459ea1fa3e8b0d8f5ee8eea6351d189091f6e7ef590028 https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0-beta/launcher-0.9.0-beta-pi5.zip
+release stable 0.9.0.1-beta
+zip pi3 1008199 563f628db8862e620d857dd4e28d38eb4b14699e8ebea03db687f4484a0d00e7 https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0.1-beta/launcher-0.9.0.1-beta-pi3.zip
+zip pi4 1071664 8a5804cd58a8780f84e796e0a5624d99d788496c82e1b40a115ab90ebcf2b2c8 https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0.1-beta/launcher-0.9.0.1-beta-pi4.zip
+zip pi5 1131344 de749056d17ec44de8cbffd025d0c4bb4f1bbec183fba54b5aa98b916ce7799a https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0.1-beta/launcher-0.9.0.1-beta-pi5.zip
 
 [metalnext]
 name MetalNext
