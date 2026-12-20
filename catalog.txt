@@ -1,0 +1,4 @@
+retrometal-catalog 1
+serial 1
+date 2026-12-20
+api 1
