@@ -1,0 +1,3 @@
+# tools/catalog fetch downloads the zips here, with a .json each, for make: only catalog.txt and catalog.sig are published
+*.zip
+*.zip.json

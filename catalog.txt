@@ -1,4 +1,16 @@
 retrometal-catalog 1
-serial 1
+serial 2
 date 2026-12-20
 api 1
+
+[launcher]
+name RETROMETAL launcher
+kind tool
+text The menu that starts, installs and updates the apps.
+licence GPL-3.0-or-later
+source https://github.com/RetroMetalProject/launcher
+
+release stable e4c103b6
+zip pi3 995633 6e42f42a7bd85466ff9acadaf67a44d7ec7fce8d9f1e088eac025fb813251831 https://github.com/RetroMetalProject/launcher/releases/download/build-e4c103b6/launcher-e4c103b6-pi3.zip
+zip pi4 1050739 9324786d4cb8eb917a29ec79f715d765375db4bbe2380fc91f800e54e9e6a68f https://github.com/RetroMetalProject/launcher/releases/download/build-e4c103b6/launcher-e4c103b6-pi4.zip
+zip pi5 1111456 b955d97f8408d719a59cb3d74ef148d894c998166fd3b9c88dadc83085c18f0b https://github.com/RetroMetalProject/launcher/releases/download/build-e4c103b6/launcher-e4c103b6-pi5.zip
