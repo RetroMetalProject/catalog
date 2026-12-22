@@ -1,5 +1,5 @@
 retrometal-catalog 1
-serial 5
+serial 6
 date 2026-12-22
 api 1
 
@@ -24,3 +24,38 @@ keep video.txt
 
 release stable 0.5.8.1-beta
 zip pi3,pi4,pi5 4746750 232ca1176e9e0ec708eadd6bdc55be5c174adcb35ce674541fa439c52fb4efd5 https://github.com/RetroMetalProject/metalnext/releases/download/v0.5.8.1-beta/metalnext-0.5.8.1-beta.zip
+
+[pce]
+name MetalEngine
+kind system
+text A NEC PC Engine / TurboGrafx-16 emulator.
+licence GPL-3.0-or-later
+source https://github.com/RetroMetalProject/metalengine
+keep cmdline.txt
+keep video.txt
+
+release stable 0.5.0-beta
+zip pi3,pi4,pi5 3009313 a97dc74ffeb9462eb2fcfd27a7d68d7af51da78d5afa83b41033bf33332ddc5f https://github.com/RetroMetalProject/metalengine/releases/download/v0.5.0-beta/pce-0.5.0-beta.zip
+
+[sms]
+name MetalMaster
+kind system
+text A Sega Master System emulator.
+licence GPL-3.0-or-later
+source https://github.com/RetroMetalProject/metalmaster
+keep cmdline.txt
+
+release stable 0.5.0-beta
+zip pi3,pi4,pi5 3081275 339677dd0b4002927e5acb9a05c8116307926a623de67bd8d7555c2ca43b0622 https://github.com/RetroMetalProject/metalmaster/releases/download/v0.5.0-beta/sms-0.5.0-beta.zip
+
+[zepto8]
+name MetalZepto8
+kind system
+text PICO-8 carts, through zepto8.
+licence GPL-3.0-or-later
+source https://github.com/RetroMetalProject/metalzepto8
+keep cmdline.txt
+keep video.txt
+
+release stable 0.5.0-beta
+zip pi3,pi4,pi5 5267878 97c1f79e9b12467c0fd47bc3f7313ce5b4a87b2fc64caf75c27f6bce65de5371 https://github.com/RetroMetalProject/metalzepto8/releases/download/v0.5.0-beta/zepto8-0.5.0-beta.zip
