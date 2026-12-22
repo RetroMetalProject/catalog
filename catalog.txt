@@ -1,6 +1,6 @@
 retrometal-catalog 1
-serial 4
-date 2026-12-20
+serial 5
+date 2026-12-22
 api 1
 
 [launcher]
@@ -10,10 +10,8 @@ text The menu that starts, installs and updates the apps.
 licence GPL-3.0-or-later
 source https://github.com/RetroMetalProject/launcher
 
-release stable 0.9.0.1-beta
-zip pi3 1008199 563f628db8862e620d857dd4e28d38eb4b14699e8ebea03db687f4484a0d00e7 https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0.1-beta/launcher-0.9.0.1-beta-pi3.zip
-zip pi4 1071664 8a5804cd58a8780f84e796e0a5624d99d788496c82e1b40a115ab90ebcf2b2c8 https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0.1-beta/launcher-0.9.0.1-beta-pi4.zip
-zip pi5 1131344 de749056d17ec44de8cbffd025d0c4bb4f1bbec183fba54b5aa98b916ce7799a https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0.1-beta/launcher-0.9.0.1-beta-pi5.zip
+release stable 0.9.0.2-beta
+zip pi3,pi4,pi5 3179084 7823adb45d13ab3d33908f392696f42ac78091f802c57f345afc63f71f87f22f https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0.2-beta/launcher-0.9.0.2-beta.zip
 
 [metalnext]
 name MetalNext
@@ -24,7 +22,5 @@ source https://github.com/RetroMetalProject/metalnext
 keep cmdline.txt
 keep video.txt
 
-release stable 0.5.8-beta
-zip pi3 1530180 1954ee20d579a263a2ae3900f175f66fe5f275c4ecf4343e0640f3250b769c85 https://github.com/RetroMetalProject/metalnext/releases/download/v0.5.8-beta/metalnext-0.5.8-beta-pi3.zip
-zip pi4 1594464 e3de8f6e442178b8f27287f45882eb6fd9d9fa8fb11bb0edcf3c181501974509 https://github.com/RetroMetalProject/metalnext/releases/download/v0.5.8-beta/metalnext-0.5.8-beta-pi4.zip
-zip pi5 1655792 7c903329c8a9ff0555f306b3cb49ae8df233982d098deedc2b6fa61ccbe18a8e https://github.com/RetroMetalProject/metalnext/releases/download/v0.5.8-beta/metalnext-0.5.8-beta-pi5.zip
+release stable 0.5.8.1-beta
+zip pi3,pi4,pi5 4746750 232ca1176e9e0ec708eadd6bdc55be5c174adcb35ce674541fa439c52fb4efd5 https://github.com/RetroMetalProject/metalnext/releases/download/v0.5.8.1-beta/metalnext-0.5.8.1-beta.zip
