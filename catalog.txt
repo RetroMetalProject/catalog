@@ -1,5 +1,5 @@
 retrometal-catalog 1
-serial 7
+serial 8
 date 2026-12-23
 api 1
 
@@ -10,8 +10,8 @@ text The menu that starts, installs and updates the apps.
 licence GPL-3.0-or-later
 source https://github.com/RetroMetalProject/launcher
 
-release stable 0.9.0.3-beta
-zip pi3,pi4,pi5 3180285 670d250ad55d6c6046bc55a590b39d5a39025add0d6b01a5c5f19439a862ad22 https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0.3-beta/launcher-0.9.0.3-beta.zip
+release stable 0.9.0.4-beta
+zip pi3,pi4,pi5 3188336 e0ae2b26917bb84dabfe6bec88e4011031833f04fb0effb0a25738c76fbd0d3e https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0.4-beta/launcher-0.9.0.4-beta.zip
 
 [metalnext]
 name MetalNext
