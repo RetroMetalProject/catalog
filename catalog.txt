@@ -1,5 +1,5 @@
 retrometal-catalog 1
-serial 8
+serial 9
 date 2026-12-23
 api 1
 
@@ -22,8 +22,8 @@ source https://github.com/RetroMetalProject/metalnext
 keep cmdline.txt
 keep video.txt
 
-release stable 0.5.8.1-beta
-zip pi3,pi4,pi5 4746750 232ca1176e9e0ec708eadd6bdc55be5c174adcb35ce674541fa439c52fb4efd5 https://github.com/RetroMetalProject/metalnext/releases/download/v0.5.8.1-beta/metalnext-0.5.8.1-beta.zip
+release stable 0.5.10-beta
+zip pi3,pi4,pi5 5179815 0b5113440af7417235c8b2608a13dfcd622ee80dc61e377e1f106ab04352dc31 https://github.com/RetroMetalProject/metalnext/releases/download/v0.5.10-beta/metalnext-0.5.10-beta.zip
 
 [pce]
 name MetalEngine
