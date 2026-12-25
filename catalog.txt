@@ -1,6 +1,6 @@
 retrometal-catalog 1
-serial 9
-date 2026-12-23
+serial 10
+date 2026-12-25
 api 1
 
 [launcher]
@@ -13,6 +13,18 @@ source https://github.com/RetroMetalProject/launcher
 release stable 0.9.0.4-beta
 zip pi3,pi4,pi5 3188336 e0ae2b26917bb84dabfe6bec88e4011031833f04fb0effb0a25738c76fbd0d3e https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0.4-beta/launcher-0.9.0.4-beta.zip
 
+[metaldore]
+name MetalDore
+kind system
+text Commodore machines: the Commodore 64.
+licence GPL-3.0-or-later
+source https://github.com/RetroMetalProject/metaldore
+keep cmdline.txt
+keep video.txt
+
+release stable 0.5.0-beta
+zip pi3,pi4,pi5 5334679 648d8e6ef5aa551cc05fc90397de3e662f0dd95b716f5b1b3ece57843e93cccc https://github.com/RetroMetalProject/metaldore/releases/download/v0.5.0-beta/metaldore-0.5.0-beta.zip
+
 [metalnext]
 name MetalNext
 kind system
@@ -24,6 +36,18 @@ keep video.txt
 
 release stable 0.5.10-beta
 zip pi3,pi4,pi5 5179815 0b5113440af7417235c8b2608a13dfcd622ee80dc61e377e1f106ab04352dc31 https://github.com/RetroMetalProject/metalnext/releases/download/v0.5.10-beta/metalnext-0.5.10-beta.zip
+
+[metalzx]
+name MetalZX
+kind system
+text ZX Spectrum: ESPectrum by Victor Iborra.
+licence GPL-3.0-or-later
+source https://github.com/RetroMetalProject/metalzx
+keep cmdline.txt
+keep video.txt
+
+release stable 0.5.0-beta
+zip pi3,pi4,pi5 4482931 f9efec2b66775e95be611961802052c6d2daa9394f69024c75a7394900f7338c https://github.com/RetroMetalProject/metalzx/releases/download/v0.5.0-beta/metalzx-0.5.0-beta.zip
 
 [pce]
 name MetalEngine
