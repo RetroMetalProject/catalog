@@ -1,5 +1,5 @@
 retrometal-catalog 1
-serial 10
+serial 11
 date 2026-12-25
 api 1
 
@@ -58,8 +58,8 @@ source https://github.com/RetroMetalProject/metalengine
 keep cmdline.txt
 keep video.txt
 
-release stable 0.5.0-beta
-zip pi3,pi4,pi5 3009313 a97dc74ffeb9462eb2fcfd27a7d68d7af51da78d5afa83b41033bf33332ddc5f https://github.com/RetroMetalProject/metalengine/releases/download/v0.5.0-beta/pce-0.5.0-beta.zip
+release stable 0.5.0.1-beta
+zip pi3,pi4,pi5 3059291 e99c306a6a7f62df4ecee10f186c353de0e1160141918cc5369238405bf0bdb4 https://github.com/RetroMetalProject/metalengine/releases/download/v0.5.0.1-beta/pce-0.5.0.1-beta.zip
 
 [sms]
 name MetalMaster
@@ -69,8 +69,8 @@ licence GPL-3.0-or-later
 source https://github.com/RetroMetalProject/metalmaster
 keep cmdline.txt
 
-release stable 0.5.0-beta
-zip pi3,pi4,pi5 3081275 339677dd0b4002927e5acb9a05c8116307926a623de67bd8d7555c2ca43b0622 https://github.com/RetroMetalProject/metalmaster/releases/download/v0.5.0-beta/sms-0.5.0-beta.zip
+release stable 0.5.0.1-beta
+zip pi3,pi4,pi5 3131179 1e53cb6f0a3b421429b2231957575f0aa9e563b78ca67648a536b292cf4ea0bc https://github.com/RetroMetalProject/metalmaster/releases/download/v0.5.0.1-beta/sms-0.5.0.1-beta.zip
 
 [zepto8]
 name MetalZepto8
@@ -81,5 +81,5 @@ source https://github.com/RetroMetalProject/metalzepto8
 keep cmdline.txt
 keep video.txt
 
-release stable 0.5.0-beta
-zip pi3,pi4,pi5 5267878 97c1f79e9b12467c0fd47bc3f7313ce5b4a87b2fc64caf75c27f6bce65de5371 https://github.com/RetroMetalProject/metalzepto8/releases/download/v0.5.0-beta/zepto8-0.5.0-beta.zip
+release stable 0.5.0.1-beta
+zip pi3,pi4,pi5 5282095 7edcc53bbaabc696373ac25d4c73a7b10fa9c96d961b252a0d67e592dc4f0b27 https://github.com/RetroMetalProject/metalzepto8/releases/download/v0.5.0.1-beta/zepto8-0.5.0.1-beta.zip
