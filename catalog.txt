@@ -1,5 +1,5 @@
 retrometal-catalog 1
-serial 13
+serial 14
 date 2026-12-26
 api 1
 
@@ -12,6 +12,18 @@ source https://github.com/RetroMetalProject/launcher
 
 release stable 0.9.0.5-beta
 zip pi3,pi4,pi5 3188760 65bebef849ca275c5c5221db61c2c6f958f0a7dd2b046ac9a137a9633b74a228 https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0.5-beta/launcher-0.9.0.5-beta.zip
+
+[metalcoupe]
+name MetalCoupe
+kind system
+text MGT SAM Coupe.
+licence GPL-3.0-or-later
+source https://github.com/RetroMetalProject/metalcoupe
+keep cmdline.txt
+keep video.txt
+
+release stable 0.5.0-beta
+zip pi3,pi4,pi5 4169333 29758219df5f96c46df1d3e6d31ea809e67a7f9d45687418c5c000176dc60ac2 https://github.com/RetroMetalProject/metalcoupe/releases/download/v0.5.0-beta/metalcoupe-0.5.0-beta.zip
 
 [metalcpc]
 name MetalCPC
