@@ -1,5 +1,5 @@
 retrometal-catalog 1
-serial 14
+serial 15
 date 2026-12-26
 api 1
 
@@ -10,13 +10,14 @@ text The menu that starts, installs and updates the apps.
 licence GPL-3.0-or-later
 source https://github.com/RetroMetalProject/launcher
 
-release stable 0.9.0.5-beta
-zip pi3,pi4,pi5 3188760 65bebef849ca275c5c5221db61c2c6f958f0a7dd2b046ac9a137a9633b74a228 https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0.5-beta/launcher-0.9.0.5-beta.zip
+release stable 0.9.0.6-beta
+zip pi3,pi4,pi5 3189832 6decaff652928d27dd6233e2942da8d5d5bb288d2606fda525181e6d065981fc https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0.6-beta/launcher-0.9.0.6-beta.zip
 
 [metalcoupe]
 name MetalCoupe
 kind system
 text MGT SAM Coupe.
+text-utf8 MGT SAM Coupé.
 licence GPL-3.0-or-later
 source https://github.com/RetroMetalProject/metalcoupe
 keep cmdline.txt
@@ -46,8 +47,8 @@ source https://github.com/RetroMetalProject/metaldore
 keep cmdline.txt
 keep video.txt
 
-release stable 0.5.0.1-beta
-zip pi3,pi4,pi5 5334443 336a38fc9cac67cba627cd21f3e166a2205876fd73bec0e4cb463eed965ea732 https://github.com/RetroMetalProject/metaldore/releases/download/v0.5.0.1-beta/metaldore-0.5.0.1-beta.zip
+release stable 0.5.0.2-beta
+zip pi3,pi4,pi5 5334555 ca41d576528ef8bb89fa9bdea022624af25095d7728ba6891afe06905c7c9636 https://github.com/RetroMetalProject/metaldore/releases/download/v0.5.0.2-beta/metaldore-0.5.0.2-beta.zip
 
 [metalnext]
 name MetalNext
