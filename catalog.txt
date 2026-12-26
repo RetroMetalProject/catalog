@@ -1,6 +1,6 @@
 retrometal-catalog 1
-serial 11
-date 2026-12-25
+serial 12
+date 2026-12-26
 api 1
 
 [launcher]
@@ -10,8 +10,8 @@ text The menu that starts, installs and updates the apps.
 licence GPL-3.0-or-later
 source https://github.com/RetroMetalProject/launcher
 
-release stable 0.9.0.4-beta
-zip pi3,pi4,pi5 3188336 e0ae2b26917bb84dabfe6bec88e4011031833f04fb0effb0a25738c76fbd0d3e https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0.4-beta/launcher-0.9.0.4-beta.zip
+release stable 0.9.0.5-beta
+zip pi3,pi4,pi5 3188760 65bebef849ca275c5c5221db61c2c6f958f0a7dd2b046ac9a137a9633b74a228 https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0.5-beta/launcher-0.9.0.5-beta.zip
 
 [metaldore]
 name MetalDore
@@ -22,8 +22,8 @@ source https://github.com/RetroMetalProject/metaldore
 keep cmdline.txt
 keep video.txt
 
-release stable 0.5.0-beta
-zip pi3,pi4,pi5 5334679 648d8e6ef5aa551cc05fc90397de3e662f0dd95b716f5b1b3ece57843e93cccc https://github.com/RetroMetalProject/metaldore/releases/download/v0.5.0-beta/metaldore-0.5.0-beta.zip
+release stable 0.5.0.1-beta
+zip pi3,pi4,pi5 5334443 336a38fc9cac67cba627cd21f3e166a2205876fd73bec0e4cb463eed965ea732 https://github.com/RetroMetalProject/metaldore/releases/download/v0.5.0.1-beta/metaldore-0.5.0.1-beta.zip
 
 [metalnext]
 name MetalNext
@@ -34,8 +34,8 @@ source https://github.com/RetroMetalProject/metalnext
 keep cmdline.txt
 keep video.txt
 
-release stable 0.5.10-beta
-zip pi3,pi4,pi5 5179815 0b5113440af7417235c8b2608a13dfcd622ee80dc61e377e1f106ab04352dc31 https://github.com/RetroMetalProject/metalnext/releases/download/v0.5.10-beta/metalnext-0.5.10-beta.zip
+release stable 0.5.10.1-beta
+zip pi3,pi4,pi5 5191303 c84be6af6e227e7feb63f10a9f2029f1886e4abc5721dc6544a70993ed8ebdd5 https://github.com/RetroMetalProject/metalnext/releases/download/v0.5.10.1-beta/metalnext-0.5.10.1-beta.zip
 
 [metalzx]
 name MetalZX
@@ -46,8 +46,8 @@ source https://github.com/RetroMetalProject/metalzx
 keep cmdline.txt
 keep video.txt
 
-release stable 0.5.0-beta
-zip pi3,pi4,pi5 4482931 f9efec2b66775e95be611961802052c6d2daa9394f69024c75a7394900f7338c https://github.com/RetroMetalProject/metalzx/releases/download/v0.5.0-beta/metalzx-0.5.0-beta.zip
+release stable 0.5.0.1-beta
+zip pi3,pi4,pi5 4482519 0433715955576930e353f857a3c8a46995b7407af8af7fc69904df52280d1828 https://github.com/RetroMetalProject/metalzx/releases/download/v0.5.0.1-beta/metalzx-0.5.0.1-beta.zip
 
 [pce]
 name MetalEngine
@@ -58,8 +58,8 @@ source https://github.com/RetroMetalProject/metalengine
 keep cmdline.txt
 keep video.txt
 
-release stable 0.5.0.1-beta
-zip pi3,pi4,pi5 3059291 e99c306a6a7f62df4ecee10f186c353de0e1160141918cc5369238405bf0bdb4 https://github.com/RetroMetalProject/metalengine/releases/download/v0.5.0.1-beta/pce-0.5.0.1-beta.zip
+release stable 0.5.0.2-beta
+zip pi3,pi4,pi5 3059049 76712f0f2d6f9b3a015ee11221ad4fb779130e68e03604e36ddc706558e434f2 https://github.com/RetroMetalProject/metalengine/releases/download/v0.5.0.2-beta/pce-0.5.0.2-beta.zip
 
 [sms]
 name MetalMaster
@@ -69,8 +69,8 @@ licence GPL-3.0-or-later
 source https://github.com/RetroMetalProject/metalmaster
 keep cmdline.txt
 
-release stable 0.5.0.1-beta
-zip pi3,pi4,pi5 3131179 1e53cb6f0a3b421429b2231957575f0aa9e563b78ca67648a536b292cf4ea0bc https://github.com/RetroMetalProject/metalmaster/releases/download/v0.5.0.1-beta/sms-0.5.0.1-beta.zip
+release stable 0.5.0.2-beta
+zip pi3,pi4,pi5 3130817 cabeeacf07dd94c14f0f9df94dc0a0ba24b015c6f85848fe2aff4f9ba289b2c0 https://github.com/RetroMetalProject/metalmaster/releases/download/v0.5.0.2-beta/sms-0.5.0.2-beta.zip
 
 [zepto8]
 name MetalZepto8
@@ -81,5 +81,5 @@ source https://github.com/RetroMetalProject/metalzepto8
 keep cmdline.txt
 keep video.txt
 
-release stable 0.5.0.1-beta
-zip pi3,pi4,pi5 5282095 7edcc53bbaabc696373ac25d4c73a7b10fa9c96d961b252a0d67e592dc4f0b27 https://github.com/RetroMetalProject/metalzepto8/releases/download/v0.5.0.1-beta/zepto8-0.5.0.1-beta.zip
+release stable 0.5.0.2-beta
+zip pi3,pi4,pi5 5281490 30f95e252683dca53e66bbaf213bb37f6916f395c489c0af7a2a7b9c3fb4e161 https://github.com/RetroMetalProject/metalzepto8/releases/download/v0.5.0.2-beta/zepto8-0.5.0.2-beta.zip
