@@ -1,6 +1,6 @@
 retrometal-catalog 1
-serial 15
-date 2026-12-26
+serial 16
+date 2026-12-27
 api 1
 
 [launcher]
@@ -59,8 +59,8 @@ source https://github.com/RetroMetalProject/metalnext
 keep cmdline.txt
 keep video.txt
 
-release stable 0.5.10.1-beta
-zip pi3,pi4,pi5 5191303 c84be6af6e227e7feb63f10a9f2029f1886e4abc5721dc6544a70993ed8ebdd5 https://github.com/RetroMetalProject/metalnext/releases/download/v0.5.10.1-beta/metalnext-0.5.10.1-beta.zip
+release stable 0.5.12-beta
+zip pi3,pi4,pi5 5200188 4d0168e8042ef63668a1046b7ab5289a0ec540dc59dfd2af1e5c4a46b1d49513 https://github.com/RetroMetalProject/metalnext/releases/download/v0.5.12-beta/metalnext-0.5.12-beta.zip
 
 [metalzx]
 name MetalZX
