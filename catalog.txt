@@ -1,5 +1,5 @@
 retrometal-catalog 1
-serial 16
+serial 17
 date 2026-12-27
 api 1
 
@@ -49,6 +49,18 @@ keep video.txt
 
 release stable 0.5.0.2-beta
 zip pi3,pi4,pi5 5334555 ca41d576528ef8bb89fa9bdea022624af25095d7728ba6891afe06905c7c9636 https://github.com/RetroMetalProject/metaldore/releases/download/v0.5.0.2-beta/metaldore-0.5.0.2-beta.zip
+
+[metaldrive]
+name MetalDrive
+kind system
+text Sega Mega Drive / Genesis.
+licence GPL-3.0-or-later
+source https://github.com/RetroMetalProject/metaldrive
+keep cmdline.txt
+keep video.txt
+
+release stable 0.5.0-beta
+zip pi3,pi4,pi5 3171236 2f54f03f7ce1687f7725509a65cc236e4f5e6a038c0017e94fd46062928b9df0 https://github.com/RetroMetalProject/metaldrive/releases/download/v0.5.0-beta/metaldrive-0.5.0-beta.zip
 
 [metalnext]
 name MetalNext
