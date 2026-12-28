@@ -1,6 +1,6 @@
 retrometal-catalog 1
-serial 18
-date 2026-12-27
+serial 19
+date 2026-12-28
 api 1
 
 [launcher]
@@ -73,6 +73,17 @@ keep video.txt
 
 release stable 0.5.12-beta
 zip pi3,pi4,pi5 5200188 4d0168e8042ef63668a1046b7ab5289a0ec540dc59dfd2af1e5c4a46b1d49513 https://github.com/RetroMetalProject/metalnext/releases/download/v0.5.12-beta/metalnext-0.5.12-beta.zip
+
+[metalstation]
+name MetalStation
+kind system
+text Sony PlayStation.
+licence GPL-3.0-or-later
+source https://github.com/RetroMetalProject/metalstation
+keep cmdline.txt
+
+release stable 0.5.0-beta
+zip pi3,pi4,pi5 4983580 256d08629c61d6337ab487bef690dcf600789a4de784e6328ef909e8227f0ecc https://github.com/RetroMetalProject/metalstation/releases/download/v0.5.0-beta/metalstation-0.5.0-beta.zip
 
 [metalzx]
 name MetalZX
