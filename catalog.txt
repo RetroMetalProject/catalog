@@ -1,5 +1,5 @@
 retrometal-catalog 1
-serial 20
+serial 21
 date 2026-12-28
 api 1
 
@@ -81,6 +81,9 @@ text Sony PlayStation.
 licence GPL-3.0-or-later
 source https://github.com/RetroMetalProject/metalstation
 keep cmdline.txt
+file PSX/BIOS/scph5501.bin 524288 11052b6499e466bbf0a709b1f9cb6834a9418e66680387912451e971cf8a1fef https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Sony/PlayStation/scph5501.bin
+file PSX/BIOS/scph5502.bin 524288 1faaa18fa820a0225e488d9f086296b8e6c46df739666093987ff7d8fd352c09 https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Sony/PlayStation/scph5502.bin
+file PSX/BIOS/scph5500.bin 524288 9c0421858e217805f4abe18698afea8d5aa36ff0727eb8484944e00eb5e7eadb https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Sony/PlayStation/scph5500.bin
 
 release stable 0.5.0-beta
 zip pi3,pi4,pi5 4983580 256d08629c61d6337ab487bef690dcf600789a4de784e6328ef909e8227f0ecc https://github.com/RetroMetalProject/metalstation/releases/download/v0.5.0-beta/metalstation-0.5.0-beta.zip
