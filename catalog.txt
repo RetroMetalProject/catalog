@@ -1,5 +1,5 @@
 retrometal-catalog 1
-serial 21
+serial 22
 date 2026-12-28
 api 1
 
@@ -46,6 +46,10 @@ licence GPL-3.0-or-later
 source https://github.com/RetroMetalProject/metaldore
 keep cmdline.txt
 keep video.txt
+file C64/ROMS/kernal 8192 83c60d47047d7beab8e5b7bf6f67f80daa088b7a6a27de0d7e016f6484042721 https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Commodore/C128/vice/C128/kernal-901227-03.bin
+file C64/ROMS/basic 8192 89878cea0a268734696de11c4bae593eaaa506465d2029d619c0e0cbccdfa62d https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Commodore/C128/vice/C128/basic-901226-01.bin
+file C64/ROMS/chargen 4096 fd0d53b8480e86163ac98998976c72cc58d5dd8eb824ed7b829774e74213b420 https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Commodore/C128/vice/C64/chargen-901225-01.bin
+file C64/ROMS/d1541II 16384 326c289c38753323d7e8167897447cf61ef35189d82eb8d75210ece949adda7c https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Commodore/C128/vice/DRIVES/dos1541ii-251968-03.bin
 
 release stable 0.5.0.2-beta
 zip pi3,pi4,pi5 5334555 ca41d576528ef8bb89fa9bdea022624af25095d7728ba6891afe06905c7c9636 https://github.com/RetroMetalProject/metaldore/releases/download/v0.5.0.2-beta/metaldore-0.5.0.2-beta.zip
