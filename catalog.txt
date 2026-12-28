@@ -1,5 +1,5 @@
 retrometal-catalog 1
-serial 19
+serial 20
 date 2026-12-28
 api 1
 
@@ -59,8 +59,8 @@ source https://github.com/RetroMetalProject/metaldrive
 keep cmdline.txt
 keep video.txt
 
-release stable 0.5.0.1-beta
-zip pi3,pi4,pi5 3252969 8bb84a7793656f5f1d54aa910e3193c241b06b74b275f030a1959ace324eef43 https://github.com/RetroMetalProject/metaldrive/releases/download/v0.5.0.1-beta/metaldrive-0.5.0.1-beta.zip
+release stable 0.5.0.2-beta
+zip pi3,pi4,pi5 3268114 290b7201b9005f62d14859f3ba3fabf6a43739165a8ab75a036da6dcb1df37dc https://github.com/RetroMetalProject/metaldrive/releases/download/v0.5.0.2-beta/metaldrive-0.5.0.2-beta.zip
 
 [metalnext]
 name MetalNext
