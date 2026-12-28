@@ -1,5 +1,5 @@
 retrometal-catalog 1
-serial 22
+serial 23
 date 2026-12-28
 api 1
 
@@ -51,8 +51,8 @@ file C64/ROMS/basic 8192 89878cea0a268734696de11c4bae593eaaa506465d2029d619c0e0c
 file C64/ROMS/chargen 4096 fd0d53b8480e86163ac98998976c72cc58d5dd8eb824ed7b829774e74213b420 https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Commodore/C128/vice/C64/chargen-901225-01.bin
 file C64/ROMS/d1541II 16384 326c289c38753323d7e8167897447cf61ef35189d82eb8d75210ece949adda7c https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Commodore/C128/vice/DRIVES/dos1541ii-251968-03.bin
 
-release stable 0.5.0.2-beta
-zip pi3,pi4,pi5 5334555 ca41d576528ef8bb89fa9bdea022624af25095d7728ba6891afe06905c7c9636 https://github.com/RetroMetalProject/metaldore/releases/download/v0.5.0.2-beta/metaldore-0.5.0.2-beta.zip
+release stable 0.5.0.3-beta
+zip pi3,pi4,pi5 5827317 ce34eea674022b5d4d90077c1eddf6d674f2ca961b3676f8c6035de427618a54 https://github.com/RetroMetalProject/metaldore/releases/download/v0.5.0.3-beta/metaldore-0.5.0.3-beta.zip
 
 [metaldrive]
 name MetalDrive
@@ -89,8 +89,8 @@ file PSX/BIOS/scph5501.bin 524288 11052b6499e466bbf0a709b1f9cb6834a9418e66680387
 file PSX/BIOS/scph5502.bin 524288 1faaa18fa820a0225e488d9f086296b8e6c46df739666093987ff7d8fd352c09 https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Sony/PlayStation/scph5502.bin
 file PSX/BIOS/scph5500.bin 524288 9c0421858e217805f4abe18698afea8d5aa36ff0727eb8484944e00eb5e7eadb https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Sony/PlayStation/scph5500.bin
 
-release stable 0.5.0-beta
-zip pi3,pi4,pi5 4983580 256d08629c61d6337ab487bef690dcf600789a4de784e6328ef909e8227f0ecc https://github.com/RetroMetalProject/metalstation/releases/download/v0.5.0-beta/metalstation-0.5.0-beta.zip
+release stable 0.5.0.1-beta
+zip pi3,pi4,pi5 5460757 4a6f8294fed6f67007c699ae1b0fa50ea5e14bbd8439fa16542e64464ee6c9c1 https://github.com/RetroMetalProject/metalstation/releases/download/v0.5.0.1-beta/metalstation-0.5.0.1-beta.zip
 
 [metalzx]
 name MetalZX
