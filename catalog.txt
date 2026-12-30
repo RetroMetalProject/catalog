@@ -1,6 +1,6 @@
 retrometal-catalog 1
-serial 23
-date 2026-12-28
+serial 24
+date 2026-12-30
 api 1
 
 [launcher]
@@ -104,6 +104,19 @@ keep video.txt
 release stable 0.5.0.1-beta
 zip pi3,pi4,pi5 4482519 0433715955576930e353f857a3c8a46995b7407af8af7fc69904df52280d1828 https://github.com/RetroMetalProject/metalzx/releases/download/v0.5.0.1-beta/metalzx-0.5.0.1-beta.zip
 
+[nes]
+name MetalNess
+kind system
+text Nintendo NES / Famicom.
+licence GPL-3.0-or-later
+source https://github.com/RetroMetalProject/metalness
+keep cmdline.txt
+keep video.txt
+file NES/disksys.rom 8192 a0a9d57cbace21bf9c85c2b85e86656317f0768d7772acc90c7411ab1dbff2bf https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Nintendo/Famicom%20Disk%20System/FDS_disksys-twinfc.rom
+
+release stable 0.5.0-beta
+zip pi3,pi4,pi5 6085079 b4c4566245ec92fc7a32ea9ff321c642a3dc52e1df498920ce88ec4f082d777c https://github.com/RetroMetalProject/metalness/releases/download/v0.5.0-beta/nes-0.5.0-beta.zip
+
 [pce]
 name MetalEngine
 kind system
@@ -113,8 +126,8 @@ source https://github.com/RetroMetalProject/metalengine
 keep cmdline.txt
 keep video.txt
 
-release stable 0.5.0.2-beta
-zip pi3,pi4,pi5 3059049 76712f0f2d6f9b3a015ee11221ad4fb779130e68e03604e36ddc706558e434f2 https://github.com/RetroMetalProject/metalengine/releases/download/v0.5.0.2-beta/pce-0.5.0.2-beta.zip
+release stable 0.5.0.3-beta
+zip pi3,pi4,pi5 3089172 5d903ee964b2dee676a7baca3adc53bba4a4c806f2c9fb8425e003b6e9a76e0d https://github.com/RetroMetalProject/metalengine/releases/download/v0.5.0.3-beta/pce-0.5.0.3-beta.zip
 
 [sms]
 name MetalMaster
@@ -124,8 +137,8 @@ licence GPL-3.0-or-later
 source https://github.com/RetroMetalProject/metalmaster
 keep cmdline.txt
 
-release stable 0.5.0.2-beta
-zip pi3,pi4,pi5 3130817 cabeeacf07dd94c14f0f9df94dc0a0ba24b015c6f85848fe2aff4f9ba289b2c0 https://github.com/RetroMetalProject/metalmaster/releases/download/v0.5.0.2-beta/sms-0.5.0.2-beta.zip
+release stable 0.5.0.3-beta
+zip pi3,pi4,pi5 3161010 ef80a5696bd0c0a8fd3657daa7e39d0f300f3f954692f42d6c3afca4a388aa4d https://github.com/RetroMetalProject/metalmaster/releases/download/v0.5.0.3-beta/sms-0.5.0.3-beta.zip
 
 [zepto8]
 name MetalZepto8
