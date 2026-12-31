@@ -1,6 +1,6 @@
 retrometal-catalog 1
-serial 24
-date 2026-12-30
+serial 25
+date 2026-12-31
 api 1
 
 [launcher]
@@ -139,6 +139,18 @@ keep cmdline.txt
 
 release stable 0.5.0.3-beta
 zip pi3,pi4,pi5 3161010 ef80a5696bd0c0a8fd3657daa7e39d0f300f3f954692f42d6c3afca4a388aa4d https://github.com/RetroMetalProject/metalmaster/releases/download/v0.5.0.3-beta/sms-0.5.0.3-beta.zip
+
+[snes]
+name MetalSnes
+kind system
+text Super Nintendo / Super Famicom.
+licence GPL-3.0-or-later
+source https://github.com/RetroMetalProject/metalsnes
+keep cmdline.txt
+keep video.txt
+
+release stable 0.5.0-beta
+zip pi3,pi4,pi5 4795513 1bb9f2a13624c770ee7946a640fb375269cc349c1be62cc84c88b2881f94c5d3 https://github.com/RetroMetalProject/metalsnes/releases/download/v0.5.0-beta/snes-0.5.0-beta.zip
 
 [zepto8]
 name MetalZepto8
