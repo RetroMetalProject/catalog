@@ -1,6 +1,6 @@
 # Retro Metal Project: catalog
 
-The catalog that the RETROMETAL launcher reads to list, download and update its programs for the Raspberry Pi 3, 4
+The catalog that the RMP launcher reads to list, download and update its programs for the Raspberry Pi 3, 4
 and 5.
 
 - `catalog.txt`: the programs, their versions and where to download them.
@@ -12,7 +12,7 @@ lives in its own repository in this organisation.
 
 ## About this repository
 
-This is the list of programs the RETROMETAL launcher reads. It is a personal project, and its development doesn't happen here.
+This is the list of programs the RMP launcher reads. It is a personal project, and its development doesn't happen here.
 
 - **Bug reports** and **suggestions** about a program go in that program's own repository. A problem with the catalog itself is welcome in the issues here. I may fix it later, or not at all, and I can't always answer.
 - **Code contributions:** I can't accept pull requests, and I can't add other people's programs to this catalog. Thank you for your interest.
