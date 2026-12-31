@@ -1,5 +1,5 @@
 retrometal-catalog 1
-serial 25
+serial 26
 date 2026-12-31
 api 1
 
@@ -10,8 +10,8 @@ text The menu that starts, installs and updates the apps.
 licence GPL-3.0-or-later
 source https://github.com/RetroMetalProject/launcher
 
-release stable 0.9.0.6-beta
-zip pi3,pi4,pi5 3189832 6decaff652928d27dd6233e2942da8d5d5bb288d2606fda525181e6d065981fc https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0.6-beta/launcher-0.9.0.6-beta.zip
+release stable 0.9.0.7-beta
+zip pi3,pi4,pi5 3204753 00988f4fd8fb070a086cbce0639b76587a47e7dbd2cc87a785615d3c6cdce129 https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0.7-beta/launcher-0.9.0.7-beta.zip
 
 [metalcoupe]
 name MetalCoupe
