@@ -1,6 +1,6 @@
 retrometal-catalog 1
-serial 27
-date 2026-12-31
+serial 28
+date 2027-01-02
 api 1
 
 [launcher]
@@ -10,8 +10,8 @@ text The menu that starts, installs and updates the apps.
 licence GPL-3.0-or-later
 source https://github.com/RetroMetalProject/launcher
 
-release stable 0.9.0.8-beta
-zip pi3,pi4,pi5 3997380 bbea1859e7f5e35091a4392675b4af8c50770b5d58477754d1ebb489960c98fd https://github.com/RetroMetalProject/launcher/releases/download/v0.9.0.8-beta/launcher-0.9.0.8-beta.zip
+release stable 0.9.2-beta
+zip pi3,pi4,pi5 4334175 876f165de1bc5ba83eb94f5c745797738cbb1552ddea0be05533d7fbf6393608 https://github.com/RetroMetalProject/launcher/releases/download/v0.9.2-beta/launcher-0.9.2-beta.zip
 
 [metalcoupe]
 name MetalCoupe
@@ -23,8 +23,8 @@ source https://github.com/RetroMetalProject/metalcoupe
 keep cmdline.txt
 keep video.txt
 
-release stable 0.5.0.1-beta
-zip pi3,pi4,pi5 4207610 41d3f0d4ba47de4d8ea85ae3dd8e38aa71fbb6b9bec0943c2dc5a40774b5dbd1 https://github.com/RetroMetalProject/metalcoupe/releases/download/v0.5.0.1-beta/metalcoupe-0.5.0.1-beta.zip
+release stable 0.5.2-beta
+zip pi3,pi4,pi5 4673639 b26da5130e7d56326351e27bd5eed936073d81617ae622f3de89ee6f446e2e8f https://github.com/RetroMetalProject/metalcoupe/releases/download/v0.5.2-beta/metalcoupe-0.5.2-beta.zip
 
 [metalcpc]
 name MetalCPC
@@ -35,8 +35,8 @@ source https://github.com/RetroMetalProject/metalcpc
 keep cmdline.txt
 keep video.txt
 
-release stable 0.5.0.1-beta
-zip pi3,pi4,pi5 6195237 22ab8028e917d97175d757f7e3455797ee8516c1e70c88891c4ffb31865cf330 https://github.com/RetroMetalProject/metalcpc/releases/download/v0.5.0.1-beta/metalcpc-0.5.0.1-beta.zip
+release stable 0.5.2-beta
+zip pi3,pi4,pi5 6656512 98eaac84dadbd39fb4e85ea541f4b7a51d0009973b2e0351cdb0ed67dec9617f https://github.com/RetroMetalProject/metalcpc/releases/download/v0.5.2-beta/metalcpc-0.5.2-beta.zip
 
 [metaldore]
 name MetalDore
@@ -51,8 +51,8 @@ file C64/ROMS/basic 8192 89878cea0a268734696de11c4bae593eaaa506465d2029d619c0e0c
 file C64/ROMS/chargen 4096 fd0d53b8480e86163ac98998976c72cc58d5dd8eb824ed7b829774e74213b420 https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Commodore/C128/vice/C64/chargen-901225-01.bin
 file C64/ROMS/d1541II 16384 326c289c38753323d7e8167897447cf61ef35189d82eb8d75210ece949adda7c https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Commodore/C128/vice/DRIVES/dos1541ii-251968-03.bin
 
-release stable 0.5.0.4-beta
-zip pi3,pi4,pi5 5854008 2d2974bb46a1d57ee49323ba4f2c5d4a3dddad72f65f33d0981671d83450d931 https://github.com/RetroMetalProject/metaldore/releases/download/v0.5.0.4-beta/metaldore-0.5.0.4-beta.zip
+release stable 0.5.2-beta
+zip pi3,pi4,pi5 6315930 4c8ec473862e3e8b05134af0337b2c42ce7edfd44176ad550605cadfe57e8e87 https://github.com/RetroMetalProject/metaldore/releases/download/v0.5.2-beta/metaldore-0.5.2-beta.zip
 
 [metaldrive]
 name MetalDrive
@@ -63,8 +63,8 @@ source https://github.com/RetroMetalProject/metaldrive
 keep cmdline.txt
 keep video.txt
 
-release stable 0.5.0.3-beta
-zip pi3,pi4,pi5 3292854 3df4699126517409307796328dab7214151a402b420f32d9de23dd1738fa0e10 https://github.com/RetroMetalProject/metaldrive/releases/download/v0.5.0.3-beta/metaldrive-0.5.0.3-beta.zip
+release stable 0.5.2-beta
+zip pi3,pi4,pi5 3751092 de12a2ed56da8163acc0f9a4001f80972e792dc2812830337308140283301762 https://github.com/RetroMetalProject/metaldrive/releases/download/v0.5.2-beta/metaldrive-0.5.2-beta.zip
 
 [metalnext]
 name MetalNext
@@ -75,8 +75,8 @@ source https://github.com/RetroMetalProject/metalnext
 keep cmdline.txt
 keep video.txt
 
-release stable 0.5.12.1-beta
-zip pi3,pi4,pi5 5236718 2745c9c936e66ddb663825749d19f602e454e64891b3fd270ab52a081a73f765 https://github.com/RetroMetalProject/metalnext/releases/download/v0.5.12.1-beta/metalnext-0.5.12.1-beta.zip
+release stable 0.5.14-beta
+zip pi3,pi4,pi5 5703135 2d310ec72f30958a68235e8ff94fdda58516248e192c6289fc9d4b4f0e902c04 https://github.com/RetroMetalProject/metalnext/releases/download/v0.5.14-beta/metalnext-0.5.14-beta.zip
 
 [metalstation]
 name MetalStation
@@ -89,8 +89,8 @@ file PSX/BIOS/scph5501.bin 524288 11052b6499e466bbf0a709b1f9cb6834a9418e66680387
 file PSX/BIOS/scph5502.bin 524288 1faaa18fa820a0225e488d9f086296b8e6c46df739666093987ff7d8fd352c09 https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Sony/PlayStation/scph5502.bin
 file PSX/BIOS/scph5500.bin 524288 9c0421858e217805f4abe18698afea8d5aa36ff0727eb8484944e00eb5e7eadb https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Sony/PlayStation/scph5500.bin
 
-release stable 0.5.0.2-beta
-zip pi3,pi4,pi5 5487431 d142551aaf1655cacada2b5c36984b461961ae322340d278b8130b5ed69fa6b7 https://github.com/RetroMetalProject/metalstation/releases/download/v0.5.0.2-beta/metalstation-0.5.0.2-beta.zip
+release stable 0.5.2-beta
+zip pi3,pi4,pi5 5948245 712fac4b0842114f40973c510a3faf9c0ae4a4bb794ba8dabaaeef8d4a81159c https://github.com/RetroMetalProject/metalstation/releases/download/v0.5.2-beta/metalstation-0.5.2-beta.zip
 
 [metalzx]
 name MetalZX
@@ -101,8 +101,8 @@ source https://github.com/RetroMetalProject/metalzx
 keep cmdline.txt
 keep video.txt
 
-release stable 0.5.0.2-beta
-zip pi3,pi4,pi5 4521885 002db3e5d78ae2edbcdf60e07ac7dc13f2e6b26ab4c6eefc71340e9c94ba92c0 https://github.com/RetroMetalProject/metalzx/releases/download/v0.5.0.2-beta/metalzx-0.5.0.2-beta.zip
+release stable 0.5.2-beta
+zip pi3,pi4,pi5 4983691 3dd86d6538b99d90a323b948fffeaa11920126b364f167a8bc103d003739ad7e https://github.com/RetroMetalProject/metalzx/releases/download/v0.5.2-beta/metalzx-0.5.2-beta.zip
 
 [nes]
 name MetalNess
@@ -114,8 +114,8 @@ keep cmdline.txt
 keep video.txt
 file NES/disksys.rom 8192 a0a9d57cbace21bf9c85c2b85e86656317f0768d7772acc90c7411ab1dbff2bf https://raw.githubusercontent.com/Abdess/retrobios/main/bios/Nintendo/Famicom%20Disk%20System/FDS_disksys-twinfc.rom
 
-release stable 0.5.0.1-beta
-zip pi3,pi4,pi5 6099119 c063ea15db365570714077880a298a7cecc42251e2ed134497d105f64b4815ed https://github.com/RetroMetalProject/metalness/releases/download/v0.5.0.1-beta/nes-0.5.0.1-beta.zip
+release stable 0.5.2-beta
+zip pi3,pi4,pi5 6558764 97aff1112f9d318dbe8109b488f06aec863fc09f72466fe247c51d95a17e6408 https://github.com/RetroMetalProject/metalness/releases/download/v0.5.2-beta/nes-0.5.2-beta.zip
 
 [pce]
 name MetalEngine
@@ -126,8 +126,8 @@ source https://github.com/RetroMetalProject/metalengine
 keep cmdline.txt
 keep video.txt
 
-release stable 0.5.0.4-beta
-zip pi3,pi4,pi5 3096887 c1e4abaf977d08d12883844d3a293ed55c0e95314affe0446ac99a7049a6d94e https://github.com/RetroMetalProject/metalengine/releases/download/v0.5.0.4-beta/pce-0.5.0.4-beta.zip
+release stable 0.5.2-beta
+zip pi3,pi4,pi5 3557847 35b716c3bfdc38fc6f26402ff0a25d56546d11883697f19ec2d7276f429c7255 https://github.com/RetroMetalProject/metalengine/releases/download/v0.5.2-beta/pce-0.5.2-beta.zip
 
 [sms]
 name MetalMaster
@@ -137,8 +137,8 @@ licence GPL-3.0-or-later
 source https://github.com/RetroMetalProject/metalmaster
 keep cmdline.txt
 
-release stable 0.5.0.4-beta
-zip pi3,pi4,pi5 3170689 e98364f3bbb96ef44d53fdba00e664dc960ce4145ae4185bc2bb1e23a0fd1304 https://github.com/RetroMetalProject/metalmaster/releases/download/v0.5.0.4-beta/sms-0.5.0.4-beta.zip
+release stable 0.5.2-beta
+zip pi3,pi4,pi5 3629536 ea2233d11504892d666b58f93b99724d3afe363c4ef2061e3a50a2277ed211e3 https://github.com/RetroMetalProject/metalmaster/releases/download/v0.5.2-beta/sms-0.5.2-beta.zip
 
 [snes]
 name MetalSnes
@@ -149,8 +149,8 @@ source https://github.com/RetroMetalProject/metalsnes
 keep cmdline.txt
 keep video.txt
 
-release stable 0.5.0.1-beta
-zip pi3,pi4,pi5 4805912 332bb8cd38d3e116ad75ca84fb65d3a1d7e46462fc4dce2893998459bd13d3e3 https://github.com/RetroMetalProject/metalsnes/releases/download/v0.5.0.1-beta/snes-0.5.0.1-beta.zip
+release stable 0.5.2-beta
+zip pi3,pi4,pi5 5267026 c3bcb57aae8d58d7d2b5f62817a7351118b5683cfa400e49f3c9e1f35293f5a6 https://github.com/RetroMetalProject/metalsnes/releases/download/v0.5.2-beta/snes-0.5.2-beta.zip
 
 [zepto8]
 name MetalZepto8
@@ -161,5 +161,5 @@ source https://github.com/RetroMetalProject/metalzepto8
 keep cmdline.txt
 keep video.txt
 
-release stable 0.5.0.3-beta
-zip pi3,pi4,pi5 5320897 394599ff6c7f37c69c6db80795af4d67e6ee190d69ac0a1fd0caf4b0f9f280df https://github.com/RetroMetalProject/metalzepto8/releases/download/v0.5.0.3-beta/zepto8-0.5.0.3-beta.zip
+release stable 0.5.2-beta
+zip pi3,pi4,pi5 5807548 26034e6a101c3cba208a0befb4a1cb61d8ab2b0fef9275739384023c4332b3da https://github.com/RetroMetalProject/metalzepto8/releases/download/v0.5.2-beta/zepto8-0.5.2-beta.zip
